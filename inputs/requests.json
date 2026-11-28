@@ -83,5 +83,28 @@
         ]
       ]
     ]
+  ],
+  "visibility": [
+    [
+      "read",
+      "east",
+      "v1"
+    ],
+    [
+      "submit",
+      "v1",
+      "g4",
+      [
+        [
+          "insert",
+          "east",
+          {
+            "id": "d5",
+            "label": "Clock",
+            "location": "s2"
+          }
+        ]
+      ]
+    ]
   ]
 }

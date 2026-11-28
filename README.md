@@ -4,16 +4,18 @@
 
 views 是关系与编辑契约。starting.json 按关系给出初始行。requests.json 的 safe、conflict 和 ambiguous 分别接在 baseline 后独立执行。
 
+visibility 从独立初始状态测试通过 east 入口添加设备。location 是地址键，关联后实际地区须符合入口的筛选条件。
+
 ## 本地运行
 
 使用 Node.js 22，无需安装依赖。查看资料清单及文件字节数：
 
-\`\`\`sh
+```sh
 node inspect-inputs.mjs
-\`\`\`
+```
 
 也可以传入一个资料目录供检查。清单入口检查 UTF-8、空文件和 JSON 外层格式。源码示例可用编辑器查看。
 
-\`\`\`sh
+```sh
 npm test
-\`\`\`
+```
