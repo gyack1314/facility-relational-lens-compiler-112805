@@ -1,0 +1,87 @@
+{
+  "baseline": [
+    [
+      "read",
+      "inspect",
+      "v1"
+    ],
+    [
+      "read",
+      "display",
+      "v1"
+    ]
+  ],
+  "safe": [
+    [
+      "change_unseen",
+      "d1",
+      "note",
+      "r9"
+    ],
+    [
+      "submit",
+      "v1",
+      "g1",
+      [
+        [
+          "move",
+          "d1",
+          "s3"
+        ],
+        [
+          "edit",
+          "s3",
+          "street",
+          "Hill-2"
+        ]
+      ]
+    ],
+    [
+      "retry",
+      "g1"
+    ]
+  ],
+  "conflict": [
+    [
+      "append",
+      "devices",
+      {
+        "id": "d4",
+        "label": "Pump",
+        "location": "s1",
+        "note": "r7"
+      }
+    ],
+    [
+      "submit",
+      "v1",
+      "g2",
+      [
+        [
+          "move",
+          "d1",
+          "s3"
+        ],
+        [
+          "delete",
+          "s1"
+        ]
+      ]
+    ]
+  ],
+  "ambiguous": [
+    [
+      "submit",
+      "v1",
+      "g3",
+      [
+        [
+          "editVisible",
+          "Lamp",
+          "River 1",
+          "Depot"
+        ]
+      ]
+    ]
+  ]
+}

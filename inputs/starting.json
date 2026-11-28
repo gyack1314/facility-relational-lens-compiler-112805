@@ -1,0 +1,39 @@
+{
+  "sites": [
+    {
+      "key": "s1",
+      "street": "River 1",
+      "zone": "east"
+    },
+    {
+      "key": "s2",
+      "street": "River 1",
+      "zone": "west"
+    },
+    {
+      "key": "s3",
+      "street": "Hill",
+      "zone": "east"
+    }
+  ],
+  "devices": [
+    {
+      "id": "d1",
+      "label": "Lamp",
+      "location": "s1",
+      "note": "r4"
+    },
+    {
+      "id": "d2",
+      "label": "Lamp",
+      "location": "s2",
+      "note": "r5"
+    },
+    {
+      "id": "d3",
+      "label": "Fan",
+      "location": "s3",
+      "note": "r6"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+relation devices key id fields label, location -> sites.key, note
+relation sites key key fields street, zone
+view inspect = devices join sites on location = key
+  select id, label, street, zone
+edit street as shared_site
+edit location as move_to_key
+delete device leaves linked site
+delete site only if no references
+view display = project inspect(label, street)
